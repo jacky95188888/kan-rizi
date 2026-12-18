@@ -496,23 +496,43 @@ body.jl-page-rz .card{border-radius:20px!important}
 body.jl-page-rz .rz-result-card h2{font-size:19px!important}
 }
 @media(prefers-reduced-motion:reduce){body.jl-page-rz *{scroll-behavior:auto!important;animation:none!important}}
-</style><style id="rz-layout-polish-v3">
-/* Visual polish while banner photo is replaced separately; no almanac calculation changes. */
-body.jl-page-rz .rz-yj-card .yj{display:grid!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr)!important;gap:12px!important;align-items:stretch!important}
-body.jl-page-rz .rz-yj-card .yj>div{min-width:0!important;padding:19px 10px 22px!important;border-radius:19px!important}
-body.jl-page-rz .rz-yj-card .yj h3{display:flex!important;align-items:center!important;justify-content:center!important;gap:8px!important;margin:0 0 17px!important;padding:0 0 13px!important;border-bottom:1px solid rgba(91,57,89,.10)!important}
-body.jl-page-rz .rz-yj-card .yj p{display:flex!important;align-content:flex-start!important;justify-content:center!important;align-items:flex-start!important;flex-wrap:wrap!important;gap:8px 6px!important;line-height:1.55!important}
-body.jl-page-rz .rz-yj-card .yj .yj-tag{display:inline-flex!important;align-items:center!important;justify-content:center!important;margin:0!important;padding:7px 9px!important;min-height:34px!important;white-space:normal!important;text-align:center!important;font-size:12px!important;line-height:1.45!important;letter-spacing:0!important;border-radius:100px!important;box-shadow:0 2px 6px rgba(42,29,42,.035)!important}
-body.jl-page-rz .rz-yj-card .yj .y{background:linear-gradient(145deg,#f5fcf7,#f9f8f2)!important}
-body.jl-page-rz .rz-yj-card .yj .j{background:linear-gradient(145deg,#fff7f8,#fdf8f6)!important}
-body.jl-page-rz .month-scene{isolation:isolate!important;overflow:hidden!important;background:linear-gradient(135deg,#25122f 0%,#3e204b 53%,#6c496c 100%)!important}
-body.jl-page-rz .month-scene .month-scene-art{background-image:radial-gradient(ellipse at 78% 27%,rgba(255,228,177,.88) 0 8%,rgba(255,228,177,.15) 8.5%,transparent 14%),linear-gradient(145deg,transparent 0 43%,rgba(161,139,174,.65) 43.2% 50%,transparent 50.2%),linear-gradient(22deg,transparent 0 48%,rgba(112,91,134,.9) 48.3% 57%,transparent 57.2%),linear-gradient(156deg,transparent 0 56%,rgba(79,67,105,.95) 56.2% 69%,transparent 69.2%),linear-gradient(180deg,#2b193b 0%,#6d5b83 60%,#c7b5b6 100%)!important;background-size:cover!important;filter:none!important;opacity:.94!important}
-body.jl-page-rz .month-scene .month-scene-art:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0 18px,rgba(255,255,255,.04) 19px,transparent 20px),linear-gradient(0deg,rgba(255,244,225,.23),transparent 36%);mix-blend-mode:screen}
-body.jl-page-rz .month-scene-copy{position:relative!important;z-index:3!important}
-body.jl-page-rz .month-scene-copy small,body.jl-page-rz .month-scene-copy h2,body.jl-page-rz .month-scene-copy .month-half-label{color:#fff9f4!important;text-shadow:0 2px 10px rgba(20,10,28,.35)!important}
-body.jl-page-rz .month-scene::after{z-index:2!important}
-@media(max-width:430px){body.jl-page-rz .rz-yj-card .yj{gap:9px!important}body.jl-page-rz .rz-yj-card .yj>div{padding:15px 7px 18px!important}body.jl-page-rz .rz-yj-card .yj .yj-tag{padding:7px 7px!important;font-size:11px!important;min-height:32px!important}body.jl-page-rz .month-scene{height:275px!important}}
-@media(max-width:350px){body.jl-page-rz .rz-yj-card .yj{grid-template-columns:1fr!important}}
+</style><style id="rz-editorial-atlas-v4">
+/* Editorial Atlas V4: curated type hierarchy, restrained framing and an original vector winter landscape. */
+body.jl-page-rz{--atlas-ink:#322c35;--atlas-plum:#43264c;--atlas-gold:#b49766;background:#f8f4ed!important;color:var(--atlas-ink)!important}
+body.jl-page-rz .wrap{max-width:740px!important;padding-bottom:55px!important}
+body.jl-page-rz .brand-banner{box-shadow:none!important;border:0!important;border-radius:0!important}
+body.jl-page-rz .brand-caption{background:#35213e!important;padding:16px 24px!important}
+body.jl-page-rz header{min-height:0!important;margin:22px 0 20px!important;padding:35px 30px 39px!important;border-radius:6px!important;border:0!important;background:#38253f!important;box-shadow:none!important;text-align:left!important}
+body.jl-page-rz header::before{right:19px!important;top:20px!important;width:135px!important;height:135px!important;border-color:rgba(215,190,142,.17)!important;opacity:.65!important}
+body.jl-page-rz header::after{inset:9px!important;border-color:rgba(215,190,142,.24)!important;border-radius:2px!important}
+body.jl-page-rz header .eyebrow{font-size:11px!important;letter-spacing:.3em!important;color:#d8bb91!important}
+body.jl-page-rz header h1{font-size:clamp(43px,10vw,66px)!important;line-height:1.2!important;margin:21px 0 18px!important;letter-spacing:.19em!important;font-weight:600!important}
+body.jl-page-rz header .orn{width:47px!important;height:1px!important;margin:0 0 17px!important;background:#bd9f6e!important}
+body.jl-page-rz header .hero-kicker{font-size:13px!important;line-height:2.05!important;letter-spacing:.11em!important;color:#f1e8e9!important}
+body.jl-page-rz .wrap>.card:first-of-type{border:1px solid #e5d9c8!important;background:#fffcf7!important;box-shadow:none!important;border-radius:8px!important;padding:23px!important}
+body.jl-page-rz .wrap>.card:first-of-type::before{content:"擇 日 查 詢"!important;letter-spacing:.32em!important;color:#806779!important}
+body.jl-page-rz .pick input{border-radius:5px!important;background:#fff!important;border-color:#d9cfc4!important}
+body.jl-page-rz .pick button{border-radius:5px!important;background:#56315d!important;box-shadow:none!important}
+body.jl-page-rz .quick button{border-radius:5px!important;background:#f9f4f4!important;border:1px solid #e5dae0!important}
+body.jl-page-rz .rz-result-card{border:1px solid #e4d9c9!important;border-radius:9px!important;box-shadow:none!important;background:#fffdfa!important}
+body.jl-page-rz .rz-result-card h2{font-weight:650!important;letter-spacing:.13em!important}
+body.jl-page-rz .month-scene{height:340px!important;border-radius:7px 7px 0 0!important;background:#344a55!important;border-bottom:0!important;overflow:hidden!important}
+body.jl-page-rz .month-scene-art{display:none!important}
+body.jl-page-rz .rz-ink-landscape{position:absolute;inset:0;width:100%;height:100%;z-index:0;display:block}
+body.jl-page-rz .month-scene::before{z-index:1!important;background:linear-gradient(90deg,rgba(17,30,41,.72),rgba(19,31,42,.18) 75%)!important}
+body.jl-page-rz .month-scene::after{display:none!important}
+body.jl-page-rz .month-scene-copy{top:33px!important;left:31px!important;max-width:85%!important;color:#fff!important}
+body.jl-page-rz .month-scene-copy small{color:#e6d3af!important;font-size:10px!important;letter-spacing:.21em!important;text-shadow:none!important}
+body.jl-page-rz .month-scene-copy strong{font-size:49px!important;line-height:1.18!important;font-weight:600!important;color:#fff9f1!important;text-shadow:0 2px 14px rgba(18,24,32,.23)!important}
+body.jl-page-rz .month-scene-copy span{border:1px solid rgba(239,217,178,.6)!important;background:rgba(37,45,55,.48)!important;backdrop-filter:blur(6px);box-shadow:none!important;border-radius:3px!important;color:#fff8ec!important;padding:9px 13px!important;font-size:11px!important;text-shadow:none!important}
+body.jl-page-rz .month-scene-icons{display:none!important}
+body.jl-page-rz .rz-yj-card .yj{gap:14px!important}
+body.jl-page-rz .rz-yj-card .yj>div{border-radius:7px!important;padding:22px 11px!important}
+body.jl-page-rz .rz-yj-card .yj .yj-tag{border-radius:4px!important;background:rgba(255,255,255,.75)!important;box-shadow:none!important;font-size:12px!important}
+body.jl-page-rz .rz-yj-card .yj .y{background:#f3f8f3!important}
+body.jl-page-rz .rz-yj-card .yj .j{background:#fcf4f3!important}
+body.jl-page-rz .rz-result-card .rz-title-icon{box-shadow:none!important}
+@media(max-width:430px){body.jl-page-rz .wrap{padding:0 15px 36px!important}body.jl-page-rz header{padding:30px 25px 34px!important;margin:18px 0!important}body.jl-page-rz header h1{font-size:47px!important}body.jl-page-rz .month-scene{height:310px!important}body.jl-page-rz .month-scene-copy{left:23px!important;top:30px!important}body.jl-page-rz .month-scene-copy strong{font-size:43px!important}body.jl-page-rz .wrap>.card:first-of-type{padding:20px 15px!important}body.jl-page-rz .rz-yj-card .yj{gap:9px!important}}
 </style></head>
 <body class="jl-page jl-page-rz"><section class="brand-banner" aria-label="東方紫易經文化傳播形象橫幅"><div class="brand-photo"><img src="./IMG_3061.jpeg" alt="東方紫易經文化傳播形象橫幅" width="1672" height="941" loading="eager" fetchpriority="high" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/jacky95188888/kan-rizi/main/IMG_3061.jpeg'"></div><div class="brand-caption"><strong>看日子</strong><span>獨立命理服務</span></div></section>
 <svg class="rz-icon-sprite" aria-hidden="true">
@@ -642,7 +662,7 @@ function monthScene(month,day){
   var halfText=day<=15?'上半月・1–15日':'下半月・16日至月底';
   var art='assets/rz/seasons/month-'+pad(month)+'-'+half+'-premium.webp';
   return '<div class="month-scene month-scene-'+half+'" style="--month-art:url(\''+art+'\')">'
-    +'<div class="month-scene-art" aria-hidden="true"></div>'
+    +'<div class="month-scene-art" aria-hidden="true"></div>'+'<svg class="rz-ink-landscape" viewBox="0 0 760 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><defs><linearGradient id="rzsky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#253b51"/><stop offset=".55" stop-color="#758e9a"/><stop offset="1" stop-color="#f3dbc0"/></linearGradient><linearGradient id="rzpeak" x1="0" y1="0" x2=".4" y2="1"><stop stop-color="#d4d9d5"/><stop offset=".35" stop-color="#82949a"/><stop offset="1" stop-color="#435b68"/></linearGradient><linearGradient id="rzfront" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#48646a"/><stop offset="1" stop-color="#203b43"/></linearGradient></defs><rect width="760" height="420" fill="url(#rzsky)"/><circle cx="595" cy="101" r="47" fill="#f7dfb0" opacity=".92"/><circle cx="595" cy="101" r="67" fill="#f7dfb0" opacity=".09"/><path d="M0 258 100 204 161 234 280 133 382 231 474 176 573 255 676 196 760 239V420H0Z" fill="#b2b6b1" opacity=".57"/><path d="M0 290 133 246 248 288 359 166 453 269 564 206 660 281 760 238V420H0Z" fill="url(#rzpeak)"/><path d="m314 221 45-55 47 57-23-13-19 5-19-15Z" fill="#f6f2e9" opacity=".85"/><path d="M0 333Q110 298 205 332T409 316Q518 296 605 322T760 307V420H0Z" fill="#d4d4c9" opacity=".45"/><path d="M0 355Q95 324 189 351T388 345Q501 326 589 348T760 332V420H0Z" fill="#f1e4ce" opacity=".42"/><path d="M0 379 98 341 169 379 255 332 360 385 455 352 544 387 648 331 760 370V420H0Z" fill="url(#rzfront)"/><g fill="none" stroke="#172f35" stroke-linecap="round"><path d="M675 382V245M675 263l-36-28m36 50 44-38m-44 69-53-29m53 10 38-27" stroke-width="6"/><path d="m675 250-16-34m16 39 19-32m-55 13-14-26m94 37 14-27m-111 77-19-20m150-8 19-25" stroke-width="3"/><path d="M110 396V294m0 30-31-21m31 9 36-27m-36 56-43-18m43 0 44-30" stroke-width="5"/></g><g fill="none" stroke="#f3eee3" stroke-width="3" opacity=".65"><path d="M0 367q160-15 290 3t270-4 200-1"/><path d="M0 392q140-14 300 1t250-1 210-5"/></g><g fill="#f4dfbb" opacity=".65"><circle cx="552" cy="66" r="2"/><circle cx="640" cy="170" r="1.5"/><circle cx="521" cy="127" r="1.4"/></g></svg>'
     +'<div class="month-scene-copy"><small>SEASONAL ALMANAC · '+(half==='a'?'FIRST HALF':'SECOND HALF')+'</small><strong>'+s[0]+'</strong><span>'+s[1]+' · '+halfText+'</span></div>'
     +'<div class="month-scene-icons">'+ico(s[2])+ico(s[3])+'</div></div>';
 }
